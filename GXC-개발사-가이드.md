@@ -492,7 +492,6 @@ Content-Type: application/json;charset=UTF-8
 ##### 4.2.Description
 사용자의 토튼 획득을 취소합니다.
 블록체인에서 기록을 삭제하는 것은 불가능하며 내부적으로는 유저의 wallet 에서 개발사측의 wallet 으로 token을 이동하게 됩니다.
-* ?? 내부적으로 확인 필요
 
 ##### 4.3.Method
 POST
@@ -559,9 +558,7 @@ Content-Type: application/json;charset=UTF-8
 * 
 ##### 4.2.Description
 사용자의 토튼 사용을 취소합니다.
-블록체인에서 기록을 삭제하는 것은 불가능하며 내부적으로는 ...
-* ?? 내부적으로 확인 필요. 소각하여 다시 발행할것인지
-* 
+
 ##### 4.3.Method
 POST
 
